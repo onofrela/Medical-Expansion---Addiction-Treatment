@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>AT_AddictionPharmacology</defName>
+    <label>addiction pharmacology</label>
+    <description>Develop pharmaceutical compounds capable of satisfying neurochemical cravings without producing the harmful effects of the original addictive substance. Allows the production of targeted treatment pills for the most common addictions in the colony.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>DrugProduction</li>
+    </prerequisites>
+    <researchViewX>10.0</researchViewX>
+    <researchViewY>2.0</researchViewY>
+    <tab>Main</tab>
+  </ResearchProjectDef>
+
+</Defs>

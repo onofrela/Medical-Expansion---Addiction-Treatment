@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Medical Expansion - Addiction Treatment</name>
+    <author>Onofre</author>
+    <packageId>onofre150.me.addictions</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <description>
+&lt;color=#5DADE2&gt;&lt;b&gt;Medical Expansion — Addiction Treatment&lt;/b&gt;&lt;/color&gt;
+Tired of your best colonists wasting their potential because of a chemical dependency? Tired of the abstinence debuffs? &lt;b&gt;This mod adds pharmaceutical treatments for addictions.&lt;/b&gt;
+Research Addiction Pharmacology, craft specialized medicine at the Drug Lab, and manage your colonists' recovery. These treatments satisfy chemical needs without the recovery reset or harmful side effects of the original drugs, allowing for a gradual and safe recovery path.
+&lt;color=#F39C12&gt;&lt;b&gt;━━━━━━ TREATMENTS ━━━━━━&lt;/b&gt;&lt;/color&gt;
+&lt;color=#2ECC71&gt;► Specialized Pills:&lt;/color&gt; Alcohol · Smokeleaf · Go-juice · Psychite (Flake/Yayo) · Wake-up · Ambrosia  
+&lt;color=#9B59B6&gt;► Scientific approach:&lt;/color&gt; Satisfy chemical needs without the high, allowing addicts to function and slowly recover.
+&lt;color=#F39C12&gt;&lt;b&gt;━━━━━━ FEATURES ━━━━━━&lt;/b&gt;&lt;/color&gt;
+&lt;b&gt;Targeted Recovery&lt;/b&gt; — specific pills for specific addictions. No one-size-fits-all solution.
+&lt;b&gt;Withdrawal Management&lt;/b&gt; — suppresses the chemical needs while the body recalibrates to surprass the addiction.
+&lt;color=#5DADE2&gt;► github.com/onofrela/Medical-Expansion---Addictions&lt;/color&gt;
+    </description>
+</ModMetaData>

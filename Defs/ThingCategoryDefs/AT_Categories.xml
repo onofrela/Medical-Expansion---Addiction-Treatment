@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>AT_AddictionTreatments</defName>
+    <label>addiction treatments</label>
+    <parent>Drugs</parent>
+    <iconPath>UI/Icons/ThingCategories/Medicine</iconPath>
+  </ThingCategoryDef>
+</Defs>

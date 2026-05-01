@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Exotic goods caravan traders (rare, 0-1 units) -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Caravan_Outlander_Exotic"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>AT_ArchoAddictionCure</thingDef>
+        <totalPriceRange>
+          <min>0</min>
+          <max>1500</max>
+        </totalPriceRange>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Orbital exotic traders (rare, 0-1 units) -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Orbital_Exotic"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>AT_ArchoAddictionCure</thingDef>
+        <totalPriceRange>
+          <min>0</min>
+          <max>1500</max>
+        </totalPriceRange>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ABSTRACT BASE RECIPE: all shared values -->
+  <RecipeDef Abstract="True" Name="AT_TreatmentPillRecipeBase">
+    <jobString>making treatment pills</jobString>
+    <workAmount>800</workAmount>
+    <workSkill>Intellectual</workSkill>
+    <workSkillLearnFactor>0.5</workSkillLearnFactor>
+    <effectWorking>Cook</effectWorking>
+    <soundWorking>Recipe_Drug</soundWorking>
+    <recipeUsers>
+      <li>DrugLab</li>
+    </recipeUsers>
+    <researchPrerequisite>AT_AddictionPharmacology</researchPrerequisite>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Neutroamine</li>
+          </thingDefs>
+        </filter>
+        <count>3</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+        <li>Neutroamine</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <skillRequirements>
+      <Intellectual>4</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <!-- RECIPE: Alcohol Treatment Pills -->
+  <RecipeDef ParentName="AT_TreatmentPillRecipeBase">
+    <defName>AT_Make_AlcoholTreatment</defName>
+    <label>make alcohol treatment pills</label>
+    <description>Synthesize pharmaceutical compounds that suppress alcohol withdrawal symptoms.</description>
+    <jobString>making alcohol treatment pills</jobString>
+    <products>
+      <AT_AlcoholTreatment>4</AT_AlcoholTreatment>
+    </products>
+  </RecipeDef>
+
+  <!-- RECIPE: Smokeleaf Treatment Pills -->
+  <RecipeDef ParentName="AT_TreatmentPillRecipeBase">
+    <defName>AT_Make_SmokeleafTreatment</defName>
+    <label>make smokeleaf treatment pills</label>
+    <description>Synthesize pharmaceutical compounds that suppress smokeleaf withdrawal symptoms.</description>
+    <jobString>making smokeleaf treatment pills</jobString>
+    <products>
+      <AT_SmokeleafTreatment>4</AT_SmokeleafTreatment>
+    </products>
+  </RecipeDef>
+
+  <!-- RECIPE: Go-juice Treatment Pills -->
+  <RecipeDef ParentName="AT_TreatmentPillRecipeBase">
+    <defName>AT_Make_GoJuiceTreatment</defName>
+    <label>make go-juice treatment pills</label>
+    <description>Synthesize pharmaceutical compounds that suppress go-juice withdrawal symptoms.</description>
+    <jobString>making go-juice treatment pills</jobString>
+    <products>
+      <AT_GoJuiceTreatment>4</AT_GoJuiceTreatment>
+    </products>
+  </RecipeDef>
+
+  <!-- RECIPE: Psychite Treatment Pills (covers flake and yayo) -->
+  <RecipeDef ParentName="AT_TreatmentPillRecipeBase">
+    <defName>AT_Make_PsychiteTreatment</defName>
+    <label>make psychite treatment pills</label>
+    <description>Synthesize pharmaceutical compounds that suppress psychite withdrawal symptoms (covers flake and yayo addiction).</description>
+    <jobString>making psychite treatment pills</jobString>
+    <products>
+      <AT_PsychiteTreatment>4</AT_PsychiteTreatment>
+    </products>
+  </RecipeDef>
+
+  <!-- RECIPE: Wake-up Treatment Pills -->
+  <RecipeDef ParentName="AT_TreatmentPillRecipeBase">
+    <defName>AT_Make_WakeUpTreatment</defName>
+    <label>make wake-up treatment pills</label>
+    <description>Synthesize pharmaceutical compounds that suppress wake-up withdrawal symptoms.</description>
+    <jobString>making wake-up treatment pills</jobString>
+    <products>
+      <AT_WakeUpTreatment>4</AT_WakeUpTreatment>
+    </products>
+  </RecipeDef>
+
+  <!-- RECIPE: Ambrosia Treatment Pills -->
+  <RecipeDef ParentName="AT_TreatmentPillRecipeBase">
+    <defName>AT_Make_AmbrosiaTreatment</defName>
+    <label>make ambrosia treatment pills</label>
+    <description>Synthesize pharmaceutical compounds that suppress ambrosia withdrawal symptoms.</description>
+    <jobString>making ambrosia treatment pills</jobString>
+    <products>
+      <AT_AmbrosiaTreatment>4</AT_AmbrosiaTreatment>
+    </products>
+  </RecipeDef>
+
+</Defs>

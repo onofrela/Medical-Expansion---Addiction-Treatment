@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_ArchoAddictionCure</defName>
+    <label>archo addiction cure</label>
+    <description>Submicroscopic archite machines engineered to identify and dismantle chemical dependency at the neural level. A single dose scours the body's reward pathways, neutralizing all active addictions and their withdrawal effects simultaneously. Extraordinarily rare — no known facility in the sector can produce them.</description>
+    <graphicData>
+      <texPath>Things/Item/AddictionPills/Archo_AddictionMedicine_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <techLevel>Archotech</techLevel>
+    <stackLimit>5</stackLimit>
+    <allowedArchonexusCount>5</allowedArchonexusCount>
+    <statBases>
+      <MarketValue>1500</MarketValue>
+      <Mass>0.03</Mass>
+      <DeteriorationRate>1</DeteriorationRate>
+    </statBases>
+    <tradeability>All</tradeability>
+    <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <foodType>Processed</foodType>
+      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+      <outcomeDoers>
+        <li Class="MedExpAT.IngestionOutcomeDoer_CureAllAddictions"/>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Alcohol</need>
+          <offset>1.0</offset>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Smokeleaf</need>
+          <offset>1.0</offset>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_GoJuice</need>
+          <offset>1.0</offset>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Psychite</need>
+          <offset>1.0</offset>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_WakeUp</need>
+          <offset>1.0</offset>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Ambrosia</need>
+          <offset>1.0</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <addictiveness>0</addictiveness>
+        <listOrder>810</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

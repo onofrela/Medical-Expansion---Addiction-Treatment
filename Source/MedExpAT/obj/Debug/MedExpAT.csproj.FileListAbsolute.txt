@@ -1,0 +1,7 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Assemblies\MedExpAT.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Assemblies\MedExpAT.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Source\MedExpAT\obj\Debug\MedExpAT.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Source\MedExpAT\obj\Debug\MedExpAT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Source\MedExpAT\obj\Debug\MedExpAT.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Source\MedExpAT\obj\Debug\MedExpAT.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Medical Expansion - Addiction Treatment\Source\MedExpAT\obj\Debug\MedExpAT.pdb

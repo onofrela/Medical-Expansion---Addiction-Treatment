@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ABSTRACT BASE: all shared properties -->
+  <ThingDef Abstract="True" Name="AT_TreatmentPillBase" ParentName="DrugPillBase">
+    <graphicData>
+      <texPath>Things/Item/AddictionPills/AddictionMedicine_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <!-- color is overridden per derived def -->
+    </graphicData>
+    <rotatable>false</rotatable>
+    <statBases>
+      <MarketValue>50</MarketValue>
+      <Mass>0.03</Mass>
+      <DeteriorationRate>2</DeteriorationRate>
+    </statBases>
+    <techLevel>Industrial</techLevel>
+    <stackLimit>25</stackLimit>
+    <allowedArchonexusCount>25</allowedArchonexusCount>
+    <ingestible>
+      <drugCategory>Medical</drugCategory>
+      <foodType>Processed</foodType>
+      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+    </ingestible>
+    <thingCategories>
+      <li>AT_AddictionTreatments</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- PILL: Alcohol Treatment -->
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_AlcoholTreatment</defName>
+    <label>alcohol treatment pill</label>
+    <description>A pharmacological compound designed to suppress alcohol cravings. When taken during withdrawal, it satisfies the body's chemical dependency and reduces withdrawal symptoms. Does not induce intoxication.</description>
+    <graphicData>
+      <color>(0.85, 0.65, 0.15)</color>
+    </graphicData>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Alcohol</need>
+          <offset>0.6</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Alcohol</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>-0.10</existingAddictionSeverityOffset>
+        <needLevelOffset>0.6</needLevelOffset>
+        <listOrder>801</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- PILL: Smokeleaf Treatment -->
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_SmokeleafTreatment</defName>
+    <label>smokeleaf treatment pill</label>
+    <description>A synthetic cannabinoid antagonist that binds to the same receptors as smokeleaf without producing euphoria. Relieves withdrawal symptoms and reduces dependency over time.</description>
+    <graphicData>
+      <color>(0.35, 0.70, 0.25)</color>
+    </graphicData>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Smokeleaf</need>
+          <offset>0.6</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Smokeleaf</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>-0.10</existingAddictionSeverityOffset>
+        <needLevelOffset>0.6</needLevelOffset>
+        <listOrder>802</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- PILL: Go-juice Treatment -->
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_GoJuiceTreatment</defName>
+    <label>go-juice treatment pill</label>
+    <description>A carefully calibrated blocker compound that targets the neurological pathways responsible for go-juice dependency. Reduces withdrawal severity without triggering the drug's combat stimulant effects.</description>
+    <graphicData>
+      <color>(0.20, 0.55, 0.95)</color>
+    </graphicData>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_GoJuice</need>
+          <offset>0.5</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>GoJuice</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>-0.15</existingAddictionSeverityOffset>
+        <needLevelOffset>0.5</needLevelOffset>
+        <listOrder>803</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- PILL: Psychite Treatment (covers both Flake and Yayo — they share the Psychite chemical) -->
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_PsychiteTreatment</defName>
+    <label>psychite treatment pill</label>
+    <description>A dopamine reuptake modulator formulated to treat psychite dependency, the shared chemical basis of both flake and yayo. Suppresses withdrawal cravings by partially activating the affected neural circuits without inducing euphoria.</description>
+    <graphicData>
+      <color>(0.75, 0.30, 0.80)</color>
+    </graphicData>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Psychite</need>
+          <offset>0.5</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Psychite</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>-0.15</existingAddictionSeverityOffset>
+        <needLevelOffset>0.5</needLevelOffset>
+        <listOrder>804</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- PILL: Wake-up Treatment -->
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_WakeUpTreatment</defName>
+    <label>wake-up treatment pill</label>
+    <description>A slow-acting sedative compound designed to counteract wake-up dependency. By gently suppressing the CNS overstimulation caused by withdrawal, it allows the body to gradually recalibrate its arousal systems.</description>
+    <graphicData>
+      <color>(0.95, 0.55, 0.10)</color>
+    </graphicData>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_WakeUp</need>
+          <offset>0.6</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>WakeUp</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>-0.10</existingAddictionSeverityOffset>
+        <needLevelOffset>0.6</needLevelOffset>
+        <listOrder>805</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+
+  <!-- PILL: Ambrosia Treatment -->
+  <ThingDef ParentName="AT_TreatmentPillBase">
+    <defName>AT_AmbrosiaTreatment</defName>
+    <label>ambrosia treatment pill</label>
+    <description>A botanical extract engineered to mimic the pleasurable neurochemical response of ambrosia without its addictive properties. Alleviates withdrawal symptoms by partially binding to the same receptors, allowing the body to wean off its dependency gradually.</description>
+    <graphicData>
+      <color>(0.60, 0.85, 0.30)</color>
+    </graphicData>
+    <ingestible>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Ambrosia</need>
+          <offset>0.6</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <chemical>Ambrosia</chemical>
+        <addictiveness>0</addictiveness>
+        <existingAddictionSeverityOffset>-0.10</existingAddictionSeverityOffset>
+        <needLevelOffset>0.6</needLevelOffset>
+        <listOrder>806</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>
